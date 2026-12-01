@@ -10,13 +10,7 @@ public class PlayerMovement : MonoBehaviour
     public float maxVel; //max velocity
 
     public float camRotation; //amt to turn cam by w/ arrow keys
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
 
-    // Update is called once per frame
     void Update()
     {
         BasicMovement();
