@@ -35,6 +35,8 @@ public class PlayerMovement : MonoBehaviour
 
         //full movement
         transform.position += vel * Time.deltaTime * transform.forward;
+        transform.position = new Vector3(transform.position.x, 
+                Mathf.Max(0, transform.position.y), transform.position.z);
     }
 
     void BasicTurn() 
