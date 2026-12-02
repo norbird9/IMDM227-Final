@@ -8,12 +8,14 @@ public class PlayerMovement : MonoBehaviour
     public float vel; //fish's velocity
     public float turn; //turn speed
     public float maxVel; //max velocity
+    public float growAmount; //how much we grow every time we eat!
 
     public float camRotation; //amt to turn cam by w/ arrow keys
 
     void Update()
     {
         BasicMovement();
+        Decelerate();
         BasicTurn();
         CameraChange();
         
@@ -37,6 +39,27 @@ public class PlayerMovement : MonoBehaviour
         transform.position += vel * Time.deltaTime * transform.forward;
         transform.position = new Vector3(transform.position.x, 
                 Mathf.Max(0, transform.position.y), transform.position.z);
+    }
+
+    void Decelerate()
+    {
+        //this is just so if we're not actively moving the fish forward, the fish will slow down
+        if(!(Keyboard.current.wKey.isPressed || Keyboard.current.sKey.isPressed))
+        {
+            //if we're currently going forward, DECREASE acceleration
+            if(vel > 0)
+            {
+                vel = Mathf.Max(vel - (accel * Time.deltaTime), -maxVel);  
+            }
+            
+            //if we're currently going backward, INCREASE acceleration
+            if(vel < 0)
+            {
+                vel = Mathf.Min(vel + (accel * Time.deltaTime), maxVel); 
+            }
+
+            //the BasicMovement() method handles applying the updated velocity to the position
+        }
     }
 
     void BasicTurn() 
@@ -72,5 +95,17 @@ public class PlayerMovement : MonoBehaviour
         {
             transform.Rotate(camRotation, 0, 0);
         }
+    }
+
+    public void GetBigger(int newPoints)
+    {
+        //whenever we eat a fish, the mouth's Eat class will call JustEaten(), which
+        //calls this method passing in the new points we just got. we grow the player fish obj
+        //scaling by the amount we've told it to grow, multiplied by the amt of points we just got
+        transform.localScale = new Vector3
+            (transform.localScale.x * growAmount * newPoints, 
+            transform.localScale.y * growAmount * newPoints, 
+            transform.localScale.z * growAmount * newPoints);
+        
     }
 }
