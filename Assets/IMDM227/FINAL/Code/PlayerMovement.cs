@@ -97,7 +97,7 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
-    public void GetBigger(int newPoints)
+    public void GetBigger(float newPoints)
     {
         //whenever we eat a fish, the mouth's Eat class will call JustEaten(), which
         //calls this method passing in the new points we just got. we grow the player fish obj

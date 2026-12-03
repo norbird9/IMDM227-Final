@@ -9,7 +9,8 @@ public class Eat : MonoBehaviour
     public float maxDistance; //max distance raycast can go
     public RaycastHit[] allCols; //will be used during raycast to store all the colliders we hit
 
-    public int eatScore = 0; //keeps track of the score we have!
+    public float eatScore = 0; //keeps track of the score we have!
+    
     void Update()
     {
         FishEat();
@@ -39,7 +40,7 @@ public class Eat : MonoBehaviour
                     
                     //every fish object has a JustEaten method that returns however many points
                     //that fish is worth; add that to our eatScore, and pass that into GetBigger()
-                    int newPoints = hit.transform.gameObject.GetComponent<Fish>().JustEaten();
+                    float newPoints = hit.transform.gameObject.GetComponent<Fish>().JustEaten();
                     eatScore += newPoints;
                     transform.parent.transform.gameObject.GetComponent<PlayerMovement>().GetBigger(newPoints);
 
