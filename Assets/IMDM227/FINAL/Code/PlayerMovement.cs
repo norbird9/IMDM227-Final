@@ -52,13 +52,13 @@ public class PlayerMovement : MonoBehaviour
         //this is just so if we're not actively moving the fish forward, the fish will slow down
         if(!(Keyboard.current.wKey.isPressed || Keyboard.current.sKey.isPressed))
         {
-            //if we're currently going forward, DECREASE acceleration
+            //if we're currently going forward, DECREASE velocity
             if(vel > 0)
             {
                 vel = Mathf.Max(vel - (accel * Time.deltaTime), -maxVel);  
             }
             
-            //if we're currently going backward, INCREASE acceleration
+            //if we're currently going backward, INCREASE velocity
             if(vel < 0)
             {
                 vel = Mathf.Min(vel + (accel * Time.deltaTime), maxVel); 
