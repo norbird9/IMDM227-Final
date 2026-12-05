@@ -52,8 +52,56 @@ PrefabInstance:
       propertyPath: m_Name
       value: Blueberry_Blue_Fish
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f04234c9fd7c64a619dda259445802b4, type: 3}
+      propertyPath: m_TagString
+      value: Food
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f04234c9fd7c64a619dda259445802b4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -873941136038210725}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f04234c9fd7c64a619dda259445802b4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4245956454307636051}
   m_SourcePrefab: {fileID: 100100000, guid: f04234c9fd7c64a619dda259445802b4, type: 3}
+--- !u!1 &8389816866699364823 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: f04234c9fd7c64a619dda259445802b4, type: 3}
+  m_PrefabInstance: {fileID: 8696437878818829446}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &-873941136038210725
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8389816866699364823}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0df8f349fed4504f841ea4714d401d0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Fish
+--- !u!65 &4245956454307636051
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8389816866699364823}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2.2450986, y: 2.8197596, z: 5.8965874}
+  m_Center: {x: 0.011972189, y: 0.07183254, z: -1.0834742}

@@ -52,8 +52,56 @@ PrefabInstance:
       propertyPath: m_Name
       value: Lemon_Yellow_Fish
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: c79d17cdc911249f4835eb86c8745322, type: 3}
+      propertyPath: m_TagString
+      value: Food
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c79d17cdc911249f4835eb86c8745322, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2028742352463772137}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c79d17cdc911249f4835eb86c8745322, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1911718062941937158}
   m_SourcePrefab: {fileID: 100100000, guid: c79d17cdc911249f4835eb86c8745322, type: 3}
+--- !u!1 &3315094250082412175 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: c79d17cdc911249f4835eb86c8745322, type: 3}
+  m_PrefabInstance: {fileID: 2504280092727253982}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2028742352463772137
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3315094250082412175}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0df8f349fed4504f841ea4714d401d0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Fish
+--- !u!65 &1911718062941937158
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3315094250082412175}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 3.5894594, y: 3.657604, z: 4.3935547}
+  m_Center: {x: -0.013628483, y: 0.020443082, z: -1.1788862}

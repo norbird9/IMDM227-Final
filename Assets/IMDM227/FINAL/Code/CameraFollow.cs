@@ -2,6 +2,14 @@ using System.Numerics;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
+
+
+
+
+/// NOTE: NO LONGER USING THIS (decided to keep this file just in case though)
+
+
+
 public class CameraFollow : MonoBehaviour
 {
 

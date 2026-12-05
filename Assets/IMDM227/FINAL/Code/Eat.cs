@@ -56,9 +56,7 @@ public class Eat : MonoBehaviour
                     float newPoints = hit.transform.gameObject.GetComponent<Fish>().JustEaten();
                     eatScore += newPoints;
                     scale *= pmove.growAmount * newPoints;
-                    pmove.GetBigger(scale);
-
-                    //Debug.Log("food found");  
+                    pmove.GetBigger(scale); 
                 }
             }       
         }    

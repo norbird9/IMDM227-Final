@@ -15,12 +15,6 @@ public class Spawner : MonoBehaviour
 
     System.Random random = new System.Random(); //so we can randomly generate Where they will spawn
 
-    void Start()
-    {
-        //fishTypes = new Fish[2];
-        //fishTypes[1]
-
-    }
     void Update()
     {
         //spawnTime will constantly have the amt of time passing added to it
@@ -32,30 +26,33 @@ public class Spawner : MonoBehaviour
             spawnTime = 0;
             SpawnFish();
         }
-        
-        
-        
     }
 
     void SpawnFish()
     {
         //get the unique spawn position of each fish!
+        //uses the random number thing we did in class; lower bounds + (difference btwn lower and upper
+        //times a random num between 0 and 1 (not including 1))
         float posx = lowerBounds.x + ((upperBounds.x - lowerBounds.x) * (float)random.NextDouble());
         float posy = lowerBounds.y + ((upperBounds.y - lowerBounds.y) * (float)random.NextDouble());
         float posz = lowerBounds.z + ((upperBounds.z - lowerBounds.z) * (float)random.NextDouble());
 
+        //update fish counter
         currNumFish++;
+
+        //instantiate fish w/ spawn position; randomly decide which 
+        //fish to spawn using WhichFish() method (below)
         GameObject newFish = Instantiate(WhichFish());
         newFish.transform.position = new Vector3(posx, posy, posz);
-        
-        
     }
 
     GameObject WhichFish() //returns which type of fish to spawn
     {
-        return fishTypes[0];
+        //get a random number (between 0 to 1), mult by how many fish we have, then floor that--
+        //that'll give us a random integer between 0 and ((number of fish) - 1)
+        int thisFish = Mathf.FloorToInt((float)random.NextDouble() * fishTypes.Length);
         
+        //we return the fish at that index!
+        return fishTypes[thisFish];
     }
-
-
 }
