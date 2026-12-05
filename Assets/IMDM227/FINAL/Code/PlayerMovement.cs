@@ -76,16 +76,33 @@ public class PlayerMovement : MonoBehaviour
         float amtToTurn = 0;
         if (Keyboard.current.aKey.isPressed)
         {
+            //for both turns, making the Turn speed a minimum, so we can still
+            //turn even if fish is stationary
             //left turn
             amtToTurn = -vel * turn * Time.deltaTime;
             if(vel < 0) amtToTurn *= -1;
+
+            //makes sure we're turning at least 'turn' amt (so fish can still
+            //turn even if stationary)
+            if(Mathf.Abs(amtToTurn) < turn)
+            {
+                //negative or positive
+                amtToTurn = amtToTurn < 0 ? -turn : turn;
+            }
         }
         if (Keyboard.current.dKey.isPressed)
         {
             //right turn
             amtToTurn = vel * turn * Time.deltaTime;
             if(vel < 0) amtToTurn *= -1;   
+
+            if(Mathf.Abs(amtToTurn) < turn)
+            {
+                //negative or positive
+                amtToTurn = amtToTurn < 0 ? -turn : turn;
+            }
         }
+
 
         //full turn
         transform.Rotate(0, amtToTurn, 0, Space.World);

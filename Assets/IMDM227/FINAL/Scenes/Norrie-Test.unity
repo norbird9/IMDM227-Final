@@ -720,9 +720,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Spawner
   fishTypes:
   - {fileID: 1002870443445987481, guid: 1acee5e58fddaf642acf90ffa9f1bb02, type: 3}
-  maxNumSpawn: 0
+  maxNumSpawn: 30
   lowerBounds: {x: -100, y: 1, z: -100}
   upperBounds: {x: 100, y: 10, z: 100}
+  spawnInterval: 8
 --- !u!4 &584379565
 Transform:
   m_ObjectHideFlags: 0
@@ -1424,7 +1425,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   accel: 4
   vel: 0
-  turn: 10
+  turn: 0.5
   maxVel: 20
   growAmount: 1.0005
   lowBound: {x: -100, y: 0, z: -100}

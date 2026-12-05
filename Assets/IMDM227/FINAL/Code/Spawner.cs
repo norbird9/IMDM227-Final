@@ -11,7 +11,7 @@ public class Spawner : MonoBehaviour
     public Vector3 upperBounds; //all of our upper bounds
 
     float spawnTime = 0; //keep track of amt of time between spawning
-    public const float spawnInterval = 10f; //amt of seconds between spawning
+    public float spawnInterval = 10f; //amt of seconds between spawning
 
     System.Random random = new System.Random(); //so we can randomly generate Where they will spawn
 
