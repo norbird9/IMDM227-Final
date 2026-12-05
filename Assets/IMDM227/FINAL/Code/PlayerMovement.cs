@@ -9,6 +9,8 @@ public class PlayerMovement : MonoBehaviour
     public float turn; //turn speed
     public float maxVel; //max velocity
     public float growAmount; //how much we grow every time we eat!
+    public Vector3 lowBound; //movement bounds, so we can't swim out of the map
+    public Vector3 highBound;
 
     public float camRotation; //amt to turn cam by w/ arrow keys
 
@@ -37,8 +39,12 @@ public class PlayerMovement : MonoBehaviour
 
         //full movement
         transform.position += vel * Time.deltaTime * transform.forward;
-        transform.position = new Vector3(transform.position.x, 
-                Mathf.Max(0, transform.position.y), transform.position.z);
+        
+        //bounds check!
+        transform.position = new Vector3
+                (Mathf.Clamp(transform.position.x, lowBound.x, highBound.x), 
+                Mathf.Clamp(transform.position.y, lowBound.y, highBound.y), 
+                Mathf.Clamp(transform.position.z, lowBound.z, highBound.z));
     }
 
     void Decelerate()
@@ -97,15 +103,12 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
-    public void GetBigger(float newPoints)
+    public void GetBigger(float newScale)
     {
         //whenever we eat a fish, the mouth's Eat class will call JustEaten(), which
-        //calls this method passing in the new points we just got. we grow the player fish obj
+        //calls this method passing in the new scale--which is where we grow the player fish obj
         //scaling by the amount we've told it to grow, multiplied by the amt of points we just got
-        transform.localScale = new Vector3
-            (transform.localScale.x * growAmount * newPoints, 
-            transform.localScale.y * growAmount * newPoints, 
-            transform.localScale.z * growAmount * newPoints);
+        transform.localScale = new Vector3(newScale, newScale, newScale);
         
     }
 }
