@@ -66,6 +66,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: dbf761416381e45a9a9eeb831b60b075, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2417698156467802816}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: dbf761416381e45a9a9eeb831b60b075, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5383283786796971091}
   m_SourcePrefab: {fileID: 100100000, guid: dbf761416381e45a9a9eeb831b60b075, type: 3}
 --- !u!1 &4685653706301767006 stripped
 GameObject:
@@ -105,3 +108,22 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 3.7480888, y: 4.0731325, z: 5.4619513}
   m_Center: {x: -0.0147743225, y: 0.13297224, z: -1.2853966}
+--- !u!114 &5383283786796971091
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4685653706301767006}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f38970805b9b436d8590f948a139fea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FishMovement
+  minSpeed: 2
+  maxSpeed: 5
+  swimSpeed: 2
+  turnSpeed: 60
+  destination: {x: 0, y: 0, z: 0}
+  lowerBounds: {x: -10, y: 1, z: -10}
+  upperBounds: {x: 20, y: 10, z: 20}
