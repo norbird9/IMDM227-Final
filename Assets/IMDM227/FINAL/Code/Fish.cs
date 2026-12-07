@@ -10,7 +10,7 @@ public class Fish : MonoBehaviour
 
     public virtual float JustEaten()
     {
-        return 1f; //the amt a fish is going to raise your score by; default is one
+        return 1f; //amt fish multiplies your scale by
         
     }
 }

@@ -29,13 +29,7 @@ public class Eat : MonoBehaviour
             //get array of all the collisions we collect from the spherecast (in the form of RaycastHits)
             //spherecast casts a sphere starting at our mouth's position, spreading out at a radius that we declare
             // (radius multiplied by amt we scale, so the mouth gets bigger as our player gets bigger),
-            //in the mouth's forward direction, for a maximum distance we specify (also scaled by scale)
-            
-            //to get the mouth position, take the scale of the object (aka length), divide by two, and
-            //add to transform's local position (aka 0 bc 0,0)
-            //Vector3 mouthPos = new 
-             //       Vector3(transform.localPosition.x, transform.localPosition.y,
-               //             transform.localPosition.z + (scale / 2)); 
+            //in the mouth's forward direction, for a maximum distance we specify (also scaled by scale) 
             allCols = Physics.SphereCastAll(mouth.transform.position, castRadius * scale, transform.forward, maxDistance * scale);
 
             //check which are fish!!

@@ -70,7 +70,7 @@ public class PlayerMovement : MonoBehaviour
 
     void BasicTurn() 
     {
-        //also similar to car hw, but separate bc we want to be 
+        //also similar to car hw, but big difference bc we want to be 
         //able to turn w/out necessarily moving at the same time
         
         float amtToTurn = 0;
@@ -124,7 +124,6 @@ public class PlayerMovement : MonoBehaviour
     {
         //whenever we eat a fish, the mouth's Eat class will call JustEaten(), which
         //calls this method passing in the new scale--which is where we grow the player fish obj
-        //scaling by the amount we've told it to grow, multiplied by the amt of points we just got
         transform.localScale = new Vector3(newScale, newScale, newScale);
         
     }

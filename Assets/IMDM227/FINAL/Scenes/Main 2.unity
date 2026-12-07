@@ -303,8 +303,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 57611a1479f132e4297b19549b1df826, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Eat
-  castRadius: 2
-  maxDistance: 2
+  castRadius: 4
+  maxDistance: 4
   eatScore: 0
   scale: 1
   pmove: {fileID: 1729618279}
@@ -1508,13 +1508,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c242fd30746597347a9fb33e0bf17fdf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
-  accel: 8
+  accel: 12
   vel: 0
   turn: 0.75
   maxVel: 50
-  growAmount: 1.05
-  lowBound: {x: -100, y: 0, z: -100}
-  highBound: {x: 100, y: 15, z: 100}
+  growAmount: 1.15
+  lowBound: {x: 0, y: 0, z: 0}
+  highBound: {x: 500, y: 225, z: 500}
   camRotation: 0.25
 --- !u!4 &1729618280
 Transform:
@@ -1731,9 +1731,9 @@ MonoBehaviour:
   - {fileID: 4406930411456283736, guid: a9d8527ac4a2e4c6eaa45a373596a84c, type: 3}
   - {fileID: 4685653706301767006, guid: 7375b1eb703d945518190bc0cd958736, type: 3}
   maxNumSpawn: 30
-  lowerBounds: {x: -100, y: 1, z: -100}
-  upperBounds: {x: 100, y: 10, z: 100}
-  spawnInterval: 8
+  lowerBounds: {x: 0, y: 25, z: 0}
+  upperBounds: {x: 500, y: 200, z: 500}
+  spawnInterval: 5
 --- !u!4 &1956230897
 Transform:
   m_ObjectHideFlags: 0
